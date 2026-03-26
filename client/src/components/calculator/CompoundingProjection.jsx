@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer } from "recharts";
-import { motion } from "framer-motion";
+// import { motion } from "framer-motion";
 
 const CompoundingProjection = () => {
   const [input, setInput] = useState({
